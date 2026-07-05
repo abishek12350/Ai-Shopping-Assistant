@@ -1,0 +1,6 @@
+{
+  "name": "Agentic AI Shopping Assistant",
+  "description": "A modern retail and e-commerce platform featuring an embedded real-time streaming AI Shopping Assistant powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
